@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #0058bc;
+  --color-primary-container: #0070eb;
+  --color-highlights: #c1e8ff;
+  --color-bg-light: #f7f9fe;
+  --color-text-navy: #001a41;
+  
+  --font-space-grotesk: var(--font-space-grotesk);
+  --font-manrope: var(--font-manrope);
+}
+
+@layer base {
+  body {
+    background-color: #f7f9fe;
+    color: #001a41;
+    font-family: var(--font-manrope);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-space-grotesk);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 20px 40px -10px rgba(0, 88, 188, 0.08);
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, #0058bc, #0070eb);
+    color: white;
+    box-shadow: 0 15px 30px -10px rgba(0, 88, 188, 0.4);
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+  }
+  
+  .btn-primary:hover {
+    box-shadow: 0 20px 40px -10px rgba(0, 88, 188, 0.5);
+    transform: translateY(-2px);
+  }
+  
+  .text-gradient {
+    color: transparent;
+    background-clip: text;
+    background-image: linear-gradient(to right, #0058bc, #007ea5);
+  }
+}
